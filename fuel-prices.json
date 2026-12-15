@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-15",
     "sources": {
       "US": "EIA.gov (Weekly Retail Gasoline Prices)",
       "EU": "EU Oil Bulletin (European Commission)",
@@ -16,16 +16,16 @@
   },
   "countries": {
     "AT": {
-      "petrol": 1.531,
-      "diesel": 1.901,
+      "petrol": 1.649,
+      "diesel": 1.991,
       "electric_kwh": 0.22,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "BE": {
-      "petrol": 1.6808,
-      "diesel": 2.148,
+      "petrol": 1.6986,
+      "diesel": 2.1214,
       "electric_kwh": 0.33,
       "currency": "EUR",
       "symbol": "€",
@@ -40,8 +40,8 @@
       "unit": "litre"
     },
     "CY": {
-      "petrol": 1.5516,
-      "diesel": 1.9403,
+      "petrol": 1.5042,
+      "diesel": 1.9098,
       "electric_kwh": 0.21,
       "currency": "EUR",
       "symbol": "€",
@@ -56,8 +56,8 @@
       "unit": "litre"
     },
     "DE": {
-      "petrol": 1.927,
-      "diesel": 2.105,
+      "petrol": 1.933,
+      "diesel": 2.101,
       "electric_kwh": 0.31,
       "currency": "EUR",
       "symbol": "€",
@@ -72,48 +72,48 @@
       "unit": "litre"
     },
     "EE": {
-      "petrol": 1.645,
-      "diesel": 1.946,
+      "petrol": 1.682,
+      "diesel": 1.955,
       "electric_kwh": 0.19,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "ES": {
-      "petrol": 1.4972,
-      "diesel": 1.7315,
+      "petrol": 1.4627,
+      "diesel": 1.695,
       "electric_kwh": 0.18,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "FI": {
-      "petrol": 1.9673,
-      "diesel": 2.3509,
+      "petrol": 2.0614,
+      "diesel": 2.4719,
       "electric_kwh": 0.15,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "FR": {
-      "petrol": 1.9593,
-      "diesel": 2.0193,
+      "petrol": 1.9604,
+      "diesel": 2.0104,
       "electric_kwh": 0.24,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "GR": {
-      "petrol": 1.885,
-      "diesel": 1.927,
+      "petrol": 1.881,
+      "diesel": 1.909,
       "electric_kwh": 0.18,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "HR": {
-      "petrol": 1.5852,
-      "diesel": 1.9154,
+      "petrol": 1.5735,
+      "diesel": 1.8391,
       "electric_kwh": 0.14,
       "currency": "EUR",
       "symbol": "€",
@@ -128,40 +128,40 @@
       "unit": "litre"
     },
     "IE": {
-      "petrol": 1.8274,
-      "diesel": 2.0137,
+      "petrol": 1.772,
+      "diesel": 1.9609,
       "electric_kwh": 0.28,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "IT": {
-      "petrol": 1.9276,
-      "diesel": 2.1897,
+      "petrol": 1.8953,
+      "diesel": 2.1713,
       "electric_kwh": 0.28,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "LT": {
-      "petrol": 1.6841,
-      "diesel": 2.1306,
+      "petrol": 1.6513,
+      "diesel": 2.0978,
       "electric_kwh": 0.16,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "LU": {
-      "petrol": 1.559,
-      "diesel": 1.871,
+      "petrol": 1.604,
+      "diesel": 1.831,
       "electric_kwh": 0.25,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "LV": {
-      "petrol": 1.6732,
-      "diesel": 1.8932,
+      "petrol": 1.6846,
+      "diesel": 1.8962,
       "electric_kwh": 0.19,
       "currency": "EUR",
       "symbol": "€",
@@ -176,8 +176,8 @@
       "unit": "litre"
     },
     "NL": {
-      "petrol": 2.1037,
-      "diesel": 2.1963,
+      "petrol": 2.138,
+      "diesel": 2.1502,
       "electric_kwh": 0.32,
       "currency": "EUR",
       "symbol": "€",
@@ -192,8 +192,8 @@
       "unit": "litre"
     },
     "PT": {
-      "petrol": 1.823,
-      "diesel": 1.986,
+      "petrol": 1.843,
+      "diesel": 1.98,
       "electric_kwh": 0.22,
       "currency": "EUR",
       "symbol": "€",
@@ -216,16 +216,16 @@
       "unit": "litre"
     },
     "SI": {
-      "petrol": 1.4346,
-      "diesel": 1.7771,
+      "petrol": 1.409,
+      "diesel": 1.709,
       "electric_kwh": 0.18,
       "currency": "EUR",
       "symbol": "€",
       "unit": "litre"
     },
     "SK": {
-      "petrol": 1.535,
-      "diesel": 1.803,
+      "petrol": 1.533,
+      "diesel": 1.802,
       "electric_kwh": 0.18,
       "currency": "EUR",
       "symbol": "€",
@@ -280,8 +280,8 @@
       "unit": "litre"
     },
     "US": {
-      "petrol": 0.9642,
-      "diesel": 1.4461,
+      "petrol": 0.9526,
+      "diesel": 1.3964,
       "electric_kwh": 0.16,
       "currency": "USD",
       "symbol": "$",
